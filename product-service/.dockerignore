@@ -1,0 +1,6 @@
+venv
+.venv
+src/venv
+__pycache__
+*.pyc
+.git

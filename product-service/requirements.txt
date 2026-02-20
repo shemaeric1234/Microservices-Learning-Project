@@ -1,0 +1,11 @@
+django
+djangorestframework
+psycopg2-binary
+gunicorn
+opentelemetry-sdk 
+opentelemetry-exporter-jaeger 
+opentelemetry-instrumentation-django 
+opentelemetry-instrumentation-requests
+djangorestframework
+djangorestframework-simplejwt
+python-jose
